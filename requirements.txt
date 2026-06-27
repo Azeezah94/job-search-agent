@@ -1,0 +1,5 @@
+langchain>=0.1.0
+langchain-anthropic>=0.1.0
+langgraph>=0.0.30
+langchain-community>=0.0.20
+tavily-python>=0.3.0
